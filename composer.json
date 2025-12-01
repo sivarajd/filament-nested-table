@@ -1,0 +1,40 @@
+{
+    "name": "sivarajd/filament-nested-table",
+    "description": "A Filament plugin for hierarchical/nested tables with expand/collapse functionality",
+    "keywords": [
+        "filament",
+        "laravel",
+        "nested-table",
+        "hierarchical",
+        "tree-view",
+        "filament-plugin"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Sivaraj Duraikannu",
+            "email": "sivaraj@techneat.in"
+        }
+    ],
+    "require": {
+        "php": "^8.2|^8.3|^8.4",
+        "filament/filament": "^4.0",
+        "illuminate/contracts": "^11.0|^12.0",
+        "spatie/laravel-package-tools": "^1.16"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sivarajd\\FilamentNestedTable\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sivarajd\\FilamentNestedTable\\FilamentNestedTableServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
